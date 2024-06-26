@@ -4,7 +4,7 @@ The idle heating issue of Ubox ALU 150a in float package mode
 One of our customers reported to us, when he just installed the float package for one-wheel and keeping power on the controller, at 20S battery, on bench, without motor connected to the controller, the controller will be heating up quickly, will reaching up to 85C degree in a few minutes. This report was upheld by few users who have same controller with same float package mode.
 
 # 2.Inspect
-When this symptom happened, the controller was at an idle but driving state: the motor is not being driving, but the MOSFETs are being driving in an idle state, each half bridge is just up-on/low off, then up off/low with a 50% duty cycle PWM.
+When this symptom happened, the controller was at an idle but driving state: the motor is not being driving, but the MOSFETs are being driving in an idle state, each half bridge is just up-on/low off, then up off/low on, with a 50% duty cycle PWM.
 
 This state can be reproduced with VESC tool desktop version, connect the controller at 85V voltage, click the keyboard control on right side bar to use key board control, then tap the right cursor key and release it, the green led of the controller will bright, the controller will idle-driving the MOSFETs, in real time data page, we can see the temperature of FETs will start to rising.
 
@@ -27,4 +27,4 @@ JMSH working well enough at working load, compared to the other FETs.
 2. Modify the “float package”, let the script release the FETs when user not riding the one-wheel, this need the package author’s help.
 
 # 5.The alternative
-To use our Ubox ALU 100V 100A LITE instead, this one use the MDT10N023RH FETs, same as the Ubox single 100V 100A, but with tiny size, lower price, and Aluminum power stage, the thermal conductivity is far better than the Ubox single 100V 100A, if we fix it on the metal frame of you vehicle, this is the advantage of Aluminum power stage.
+To use our Ubox ALU 100V 100A LITE instead, this one use the MDT10N023RH FETs, same as the Ubox single 100V 100A, but with tiny size, lower price, and Aluminum power stage, the thermal conductivity is far better than the Ubox single 100V 100A, if we fix it on the metal frame of you vehicle. This is the advantage of Aluminum power stage.
