@@ -1,5 +1,7 @@
 **Adapter V3 manual**
 
+//Editing
+
 Updated on 2024/3/21
 
 The Adapter V3 is designed to make wiring and configurating more conveniently and intuitively for build the e-bike/e-scooter and other vehicle types. It's a upgrade version of our Adapter V2.
