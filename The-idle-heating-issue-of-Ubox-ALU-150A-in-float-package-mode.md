@@ -1,4 +1,4 @@
-The idle heating issue of Ubox ALU 150a in float package mode
+**The idle heating issue of Ubox ALU 150a in float package mode**
 
 # 1.Symptom
 One of our customers reported to us, when he just installed the float package for one-wheel and keeping power on the controller, at 20S battery, on bench, without motor connected to the controller, the controller will be heating up quickly, will reaching up to 85C degree in a few minutes. This report was upheld by few users who have same controller with same float package mode.
