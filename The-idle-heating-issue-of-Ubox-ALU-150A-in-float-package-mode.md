@@ -16,6 +16,8 @@ Set lower switching frequency, for example 3Khz, will ease this heating.
 
 The Ubox single 100V 100A and Ubox ALU 100V 100A lite don’t have this issue.
 
+Other applications such as PPM, UART, ADC, etc., at current control modes, don't have this issue. Since the controller will not drive the FETs When input signal is idle.
+
 # 3.Explain
 This may be caused by the source-drain capacitance of the JMSH1001ATL FETs, on a single half bridge, a single PWM cycle, when high side FET on/low side FET off, the low side FET will be charged, when high side off/low side on, the low side FET will be discharged. This procedure made a current flow from batt+ to batt-, generate the heat.
 
