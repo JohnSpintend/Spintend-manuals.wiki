@@ -27,4 +27,4 @@ JMSH working well enough at working load, compared to the other FETs.
 2. Modify the “float package”, let the script release the FETs when user not riding the one-wheel, this need the package author’s help.
 
 # 5.The alternative
-To use our Ubox ALU 100V 100A LITE instead, this one use the MDT10N023RH FETs, same as the Ubox single 100V 100A, but with tiny size, lower price, and Aluminum power stage, the thermal conductivity is far better than the Ubox single 100V 100A, if we fix it on the metal frame of you vehicle. This is the advantage of Aluminum power stage.
+To use our Ubox ALU 100V 100A LITE instead, this one uses the MDT10N023RH FETs, same as the Ubox single 100V 100A, but with compact size, lower price, and Aluminum power stage, the thermal conductivity is far better than the Ubox single 100V 100A, if we fix it on the metal frame of you vehicle, bottom sticking to the metal surface. This is the advantage of Aluminum power stage.
