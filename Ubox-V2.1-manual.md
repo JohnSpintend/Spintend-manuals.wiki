@@ -15,11 +15,12 @@ Support both latching and momentary button, ignition, and CAN bus cable input.
 
 With momentary button, you can config the shutdown mode in the VESC tool, App Settings=>General=>General=>Shutdown mode.
 
-With latching button or ignition, or CAN bus cable, the Ubox V2.1 will stay power on mode till these power on input released.
+With latching button or ignition, or CAN bus cable, the Ubox V2.1 will stay power on mode till these power on inputs released.
 
 Note: Do not use momentary button to do firmware upgrade, use latching button instead, otherwise will brick the controller.
 
 # The onboard CAN bus switch
+Just use a tweezers or a needle to turn on/off the CAN bus switch.
 
 # The onboard 12V aux ports
 They are high-side switch mode, which means they can be combined to drive co-ground lights or similar devices.
