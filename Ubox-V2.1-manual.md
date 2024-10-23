@@ -8,7 +8,7 @@ Ubox V2.1 is a revision of Ubox 2.0, the main change is removed the onboard 2.4G
 # Firmware
 https://github.com/JohnSpintend/Ubox_FW/blob/main/FW%206.5/UBOX_V2_75/VESC_UBOX_V2.1_75_FW6.05.bin
 
-This customized firmware supports On/off and the brake light control.
+This customized firmware supports on/off and the brake light control(co-working with lisp script).
 
 # The power on/off
 Support both latching and momentary button, ignition, and CAN bus cable input.
