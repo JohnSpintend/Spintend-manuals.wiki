@@ -1,6 +1,5 @@
 **Adapter V3 manual**
 
-//Editing
 
 Updated on 2024/3/21
 
