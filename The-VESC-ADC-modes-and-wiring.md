@@ -17,13 +17,13 @@ ADC is an abbreviation for analog-to-digital converter.
 
 For VESC, ADC means a analog input signal that connected to the ADC1/ADC2 pin of the Comm port of VESC.
 
-A potentiometer is a ADC for VESC.
+A potentiometer can be an ADC input for VESC.
 
-A e-bike throttle handle is a ADC for VESC.
+An e-bike throttle handle can be an ADC input for VESC.
 
-A Thum-nail throttle is ADC too.
+A Thum-nail throttle can be an ADC input.
 
-A simple voltage within 0-3.3V range is a ADC too.
+A simple voltage within 0-3.3V range can be an ADC input .
 
 
 # How to connect a 'button' device to ADC pin to implement a brake?
