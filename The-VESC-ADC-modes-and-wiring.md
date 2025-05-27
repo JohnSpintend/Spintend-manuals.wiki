@@ -21,9 +21,9 @@ A potentiometer can be an ADC input for VESC.
 
 An e-bike throttle handle can be an ADC input for VESC.
 
-A Thum-nail throttle can be an ADC input.
+A Thum-nail throttle can be an ADC input too.
 
-A simple voltage within 0-3.3V range can be an ADC input .
+A simple voltage within 0-3.3V range can be an ADC input too.
 
 
 # How to connect a 'button' device to ADC pin to implement a brake?
