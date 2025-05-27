@@ -9,7 +9,7 @@
 
 For VESC, button is mean an electrically ON/OFF switching device that usually has two pins, we can use it to make high/low voltage signal to VESC. 
 
-The switch embeded in the brake handle is a button for VESC.
+The switch embeded in the brake handle can be a button for VESC.
 
 # What is a 'ADC'?
 
