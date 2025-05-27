@@ -32,7 +32,7 @@ Unfortunately, VESC only accepts the ADC signal to make braking. But the common 
 
 So we have to simulate a ADC signal to VESC, according to the handle-switch state. The limitation of this solution is that we can only simulate two fixed voltage signals: high and low.
 
-# Wiring:  
+## Wiring:  
 We need an extra 10K ohm resistor.
 
 On two pins of the switch, one connect to GND, one connect to ADC2 pin of the Comm port. THEN,  on the two pins of the 10K ohm resistor, one connect to the ADC2 pin of the Comm port, one connect to the 3.3V(or VCC/VDD) pin of the Comm port.
