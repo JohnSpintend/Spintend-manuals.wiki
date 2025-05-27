@@ -30,7 +30,7 @@ A simple voltage within 0-3.3V range is a ADC too.
 
 Unfortunately, VESC only accepts the ADC signal to make braking. But the common e-bikes are using a switching handle to give the brake signal to controller.
 
-So we have to simulate a ADC signal to VESC, according to the handle-switch state. The limitation of this solution is that we can only simulate high and low two fixed voltage signals. 
+So we have to simulate a ADC signal to VESC, according to the handle-switch state. The limitation of this solution is that we can only simulate two fixed voltage signals: high and low.
 
 # Wiring:  
 We need an extra 10K ohm resistor.
