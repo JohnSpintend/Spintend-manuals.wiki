@@ -7,7 +7,7 @@
 
 # What is a 'Button'?
 
-For VESC, button is mean an electrically ON/OFF switching device that usually has two pins, we can use it to make high/low voltage signal to VESC. 
+For VESC, button means an electrically ON/OFF switching device that usually has two pins, we can use it to make high/low voltage signal to VESC. 
 
 The switch embeded in the brake handle can be a button for VESC.
 
@@ -15,7 +15,7 @@ The switch embeded in the brake handle can be a button for VESC.
 
 ADC is an abbreviation for analog-to-digital converter.
 
-For VESC, ADC is mean a analog input signal that connected to the ADC1/ADC2 pin of the Comm port of VESC.
+For VESC, ADC means a analog input signal that connected to the ADC1/ADC2 pin of the Comm port of VESC.
 
 A potentiometer is a ADC for VESC.
 
