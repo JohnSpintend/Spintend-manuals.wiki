@@ -1,4 +1,4 @@
-| Control type | Simple explain | Wiring if UART not used | Wiring if UART also used | 
+| Control type | Simple explain | Wiring if use ADC only | Wiring if use ADC and UART | 
 | -------------| ------------- | ------------- | ------------- | 
 | Current Reverse Button|ADC1: speed<br>Button :reverse| Throttle-->ADC1<br>Button-->RX | Throttle-->ADC1<br> Button-->PPM|
 | Current Reverse ADC2 Brake Button | ADC1: speed<br>ADC2: brake<br>Button: reverse | Throttle-->ADC1<br>Brake-->ADC2<br>Button-->Rx | Throttle-->ADC1<br> Brake-->ADC2;<br> Button-->PPM; |
