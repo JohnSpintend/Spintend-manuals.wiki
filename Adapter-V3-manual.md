@@ -168,4 +168,4 @@ A: The 12V for adapter is for power the lights, and horn, the logic circuit is u
 https://github.com/JohnSpintend/Adapter-V3-FW
 
 # See also
-[Main Page](http://175.178.7.90/index.php?title=Main_Page)
+[Main Page](https://github.com/JohnSpintend/Spintend-manuals/wiki)
