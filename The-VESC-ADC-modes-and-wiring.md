@@ -12,7 +12,7 @@ Then, goto APP settings->ADC->General tab->Control Type, to select control type.
 ## Below is most used types: 
 
 | Control type | Simple explain | Wiring if APP to use ADC only | Wiring if APP to use ADC and UART | 
-| -------------：| ------------- | ------------- | ------------- | 
+| -------------| ------------- | ------------- | ------------- | 
 | Current Reverse Button|ADC1: speed<br>Button :reverse| Throttle-->ADC1<br>Button-->RX | Throttle-->ADC1<br> Button-->PPM|
 | Current Reverse ADC2 Brake Button | ADC1: speed<br>ADC2: brake<br>Button: reverse | Throttle-->ADC1<br>Brake-->ADC2<br>Button-->Rx | Throttle-->ADC1<br> Brake-->ADC2;<br> Button-->PPM; |
 | Current Reverse Button Brake Center | ADC1>Middle: run<br>ADC1<Middle: brake<br> Button: reverse | Throttle-->ADC1<br>Button-->RX | Throttle-->ADC1<br> Button-->PPM |
