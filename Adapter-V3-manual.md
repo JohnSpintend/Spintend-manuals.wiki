@@ -117,19 +117,21 @@ Video: https://youtu.be/AG2tJWBJxPk?si=GKEKD_KVNpefskuN
 
 If you want to config the VESC manually, follow below steps:
 
-Connect VESC to the VESC tool, read and reset the App settings. If you are configuring multi-wheel driving, go to 'Can Message Rate 1', set the checkboxes 'status 1 - 4' or more if you need them.
-Go to App Settings->General->General page, set 'APP to use' to 'ADC'.
-App Settings->ADC->General page, set 'Control Type' to 'Current No Reverse Brake ADC2'. If you want use cruise function, set the checkbox ‘Enable Cruise Control’.
-App Settings->ADC->Mapping page, set 'ADC1 Start Voltage' to 0.1V, ADC1 End Voltage to 3.1V, 'ADC2 Start Voltage' to 0.1V, ADC2 End Voltage to 3.1V.
-Write the App configuration to VESC.
-Finished, to try the throttle/brake to check if they are working properly.
+1. Connect VESC to the VESC tool, read and reset the App settings. If you are configuring multi-wheel driving, go to 'Can Message Rate 1', set the checkboxes 'status 1 - 4' or more if you need them.
+2. Go to App Settings->General->General page, set 'APP to use' to 'ADC'.
+3. App Settings->ADC->General page, set 'Control Type' to 'Current No Reverse Brake ADC2'. If you want use cruise function, set the checkbox ‘Enable Cruise Control’.
+4. App Settings->ADC->Mapping page, set 'ADC1 Start Voltage' to 0.1V, ADC1 End Voltage to 3.1V, 'ADC2 Start Voltage' to 0.1V, ADC2 End Voltage to 3.1V.
+5. Write the App configuration to VESC.
+6. Finished, to try the throttle/brake to check if they are working properly.
+
 ## Constant TWD/multi-WD configuration
+
 If you want to build a CAN bus relayed multi-driving system, as one VESC accepts the throttle input, the others follow it by CAN bus connection, just config the VESC who accepts the throttle input with above steps, then config the rest of the VESCs as:
 
-Read and reset the App settings.
-App Settings->General->General page, set **'APP to use' to 'no App'**, or 'UART' if you want UART communication with this VESC.
-App Settings->General->General page, in 'CAN Message Rate1', set the 'Status1-4' check boxes.
-Write the App configuration to this VESC.
+1. Read and reset the App settings.
+2. App Settings->General->General page, set **'APP to use' to 'no App'**, or 'UART' if you want UART communication with this VESC.
+3. App Settings->General->General page, in 'CAN Message Rate1', set the 'Status1-4' check boxes.
+4. Write the App configuration to this VESC.
 
 **Tip:** If you can not find all the VESCs on the CAN bus, may be some of them have same VESC ID, they are in App Settings->General->General page, you can try to modify them manually, or reset the App settings.
 
