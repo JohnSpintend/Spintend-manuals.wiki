@@ -1,5 +1,6 @@
 **Adapter V3 manual**
 
+Editing
 
 Updated on 2024/3/21
 
@@ -127,11 +128,11 @@ App Settings->General->General page, in 'CAN Message Rate1', set the 'Status1-4'
 Write the App configuration to this VESC.
 Tip: If you can not find all the VESCs on the CAN bus, may be some of them have same VESC ID, they are in App Settings->General->General page, you can try to modify them manually, or reset the App settings.
 
-Concludes and explains
-The 'power limit mode', and 'two/one way throttle switching mode' in adapter V2, are been canceled now, they are rarely used, and some times make confusion.
-The reverse function is mapped on to the RX pin of VESC's ADC & UART socket. And the cruise function onto the TX pin. So we suggested to use ADC only mode instead of ADC and UART mode. This is a link to illustrate the mapping of TX RX pins: https://vesc-project.com/node/600
+# Concludes and explains
+1. The 'power limit mode', and 'two/one way throttle switching mode' in adapter V2, are been canceled now, they are rarely used, and some times make confusion.
+2. The reverse function is mapped on to the RX pin of VESC's ADC & UART socket. And the cruise function onto the TX pin. So we suggested to use ADC only mode instead of ADC and UART mode. This is a link to illustrate the mapping of TX RX pins: https://vesc-project.com/node/600
 If you don't need the reverse and cruise function, you can set the 'APP to use' to 'ADC and UART'.
-There are many ADC control mode in the VESC, the most flexible mode is Current Reverse ADC2 Brake Button, it supports cruise, reverse, and ADC brake, if you want a button brake, you can let the brake input connect to a button with the other pin of the button connected to VDD (3.3V).
+3. There are many ADC control mode in the VESC, the most flexible mode is Current Reverse ADC2 Brake Button, it supports cruise, reverse, and ADC brake, if you want a button brake, you can let the brake input connect to a button with the other pin of the button connected to VDD (3.3V).
 For UBox's power button click function, please refer: [The power button of Ubox.](http://175.178.7.90/index.php?title=The_power_button_of_Ubox)
 On Ubox dual, the two/one wheel drive switching can also be achieved by Ubox's power button to turn on/off its internal CAN bus connection.
 For the ignite key and voltage meter of Ubox V2, Ubox single 100V, Ubox ALU family , please refer: [The CAN-IN and IGNITE socket of Ubox V2.](http://175.178.7.90/index.php?title=The_CAN-IN_and_IGNITE_socket_of_Ubox_V2)
@@ -141,18 +142,22 @@ Use a battery to power the system instead of a AC adapter power source, because 
 For two/one wheel drive switchable mode, when switch to one wheel mode, the ADC1 and ADC2 pins of secondary ESC are floating! This is the default circuit design of most VESC hardware, a floating ADC input is easy to be interfered, cause the ESC out of control! Make pull down resistors on ADC pins to the GND, 20K - 30K is usually appropriate. Ubox V2 and Ubox single 100V have built in pulldown resistors, no need extra pulldown resistors.
 Since our solution is based on open source VESC, users should fully understand the risks of open source projects. This article only describes the possibility of this build method, and is not responsible for the damage and accidents caused by user themselves.
 This product is for DIY purpose, so we only offer a very limited warranty.
-FAQ
+
+# FAQ
 Q: What is the requirement of the lights and horn?
+
 A: The adapter is designed for 12V power source, so they need to be 12V spec. And the total current is limited within 3A, if you are using Ubox as 12V power source.
 
 Q: Can my Bluetooth or DAVEGA share the 8 pin UART-ADC port with adapter V2?
+
 A: The Bluetooth and DAVEGA are using the UART port, so you can pick out the TX&RX of the UART wires from the 8pin cable to connect them, and set the ‘APP to Use’ to 'ADC and UART'.
 
 Q: My VESC only have a 5V power source, can I use this adapter?
+
 A: The 12V for adapter is for power the lights, and horn, the logic circuit is using the 5V, if your lights and horn can work with 5V, you can connect your 5V source into the adapter's 12V socket, they will working.
 
-Firmware and PC loader app
+# Firmware and PC loader app
 https://github.com/JohnSpintend/Adapter-V3-FW
 
-See also
+# See also
 [Main Page](http://175.178.7.90/index.php?title=Main_Page)
