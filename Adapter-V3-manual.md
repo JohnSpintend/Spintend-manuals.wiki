@@ -92,7 +92,7 @@ So the ADC2 input is no needed for VESC, set the APP mode to "Current", set to "
 ![](https://github.com/JohnSpintend/Spintend-manuals/blob/main/pictures/The_lights_and_horn_output_ports.jpg)
 
 ## Throttle current monitor
-![](https://github.com/JohnSpintend/Spintend-manuals/blob/main/pictures/The_lights_and_horn_output_ports.jpg)
+![]()
 
 # Calibrations before use
 
