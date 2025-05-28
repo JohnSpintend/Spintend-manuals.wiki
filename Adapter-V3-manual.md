@@ -27,7 +27,7 @@ Two/one wheel drive support.
 Convert 5V throttle and analog brake input signal to 3.3V range, no harm to VESC.
 
 # Wiring
-![Ewheel_ADC_Adapter_V3_wiring_diagram](http://175.178.7.90/index.php?title=File:Ewheel_ADC_Adapter_V3_wiring_diagram.jpg)
+![Adapter V3 wiring](https://github.com/JohnSpintend/Spintend-manuals/blob/main/pictures/EwheelADCAdapterV3wiringdiagram.jpg)
 
 * Mechanical brake, light, horn, reverse and cruise are actually switches, we don't need to distinguish the two wires of each switch.
 
