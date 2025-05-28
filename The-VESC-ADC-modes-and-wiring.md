@@ -1,4 +1,16 @@
-| Control type | Simple explain | Wiring if use ADC only | Wiring if use ADC and UART | 
+# Config the ADC control type in VESC tool
+
+In VESC tool, goto APP settings->General->General tab->APP to Use, to select the usage you wanted, **ADC** only or **ADC and UART**.
+![select the app to use adc](https://github.com/JohnSpintend/Spintend-manuals/blob/main/pictures/select%20the%20app%20to%20use%20adc.jpg)
+
+
+Then, goto APP settings->ADC->General tab->Control Type, to select control type. 
+![secect the adc control type](https://github.com/JohnSpintend/Spintend-manuals/blob/main/pictures/select%20the%20ADC%20control%20type.jpg)
+
+
+## Below is most used types: 
+
+| Control type | Simple explain | Wiring if APP to use ADC only | Wiring if APP to use ADC and UART | 
 | -------------| ------------- | ------------- | ------------- | 
 | Current Reverse Button|ADC1: speed<br>Button :reverse| Throttle-->ADC1<br>Button-->RX | Throttle-->ADC1<br> Button-->PPM|
 | Current Reverse ADC2 Brake Button | ADC1: speed<br>ADC2: brake<br>Button: reverse | Throttle-->ADC1<br>Brake-->ADC2<br>Button-->Rx | Throttle-->ADC1<br> Brake-->ADC2;<br> Button-->PPM; |
