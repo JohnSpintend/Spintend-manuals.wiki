@@ -91,7 +91,7 @@ So the ADC2 input is no needed for VESC, set the APP mode to "Current", set to "
 
 ## Throttle current monitor
 
-#Calibrations before use
+# Calibrations before use
 
 By knowing the exactly input range of the throttle and analog brake, Adapter V3 can output precise and full range voltage signal to VESC. To achieve this, we need do the calibration.
 
