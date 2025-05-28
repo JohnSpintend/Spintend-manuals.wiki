@@ -5,6 +5,7 @@ In VESC tool, goto APP settings->General->General tab->APP to Use, to select the
 
 
 Then, goto APP settings->ADC->General tab->Control Type, to select control type. 
+
 ![secect the adc control type](https://github.com/JohnSpintend/Spintend-manuals/blob/main/pictures/select%20the%20ADC%20control%20type.jpg)
 
 
