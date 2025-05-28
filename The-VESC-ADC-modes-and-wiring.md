@@ -51,7 +51,7 @@ On two pins of the switch, one connect to GND, one connect to ADC2 pin of the Co
 
 Config in VESC tool: choose 'Current No Reverse Brake ADC2' control type, or other type with 'ADC2' in its name.
 
-And don't forget to invert the ADC2 input.
+**And don't forget to invert the ADC2 input.**
 ![invert the ADC2 input](https://github.com/JohnSpintend/Spintend-manuals/blob/main/pictures/Invert%20the%20ADC2%20input.jpg)
 
 
