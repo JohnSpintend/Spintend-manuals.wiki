@@ -86,7 +86,7 @@ So the ADC2 input is no needed for VESC, set the APP mode to "Current", set to "
 ![The_brake,_throttle_level,_and_trun_leftright_switch](https://github.com/JohnSpintend/Spintend-manuals/blob/main/pictures/The_brake%2C_throttle_level%2C_and_trun_leftright_switch.jpg)
 
 ## The cruise, reverse, and horn inputs
-![](https://github.com/JohnSpintend/Spintend-manuals/blob/main/pictures/The_cruise%2C_reverse%2C_and_horn_function.jpg)
+![The_cruise_reverse_and_horn_function.jpg](https://github.com/JohnSpintend/Spintend-manuals/blob/main/pictures/The_cruise%2C_reverse%2C_and_horn_function.jpg)
 
 ## The lights and horn output ports
 ![](https://github.com/JohnSpintend/Spintend-manuals/blob/main/pictures/The_lights_and_horn_output_ports.jpg)
