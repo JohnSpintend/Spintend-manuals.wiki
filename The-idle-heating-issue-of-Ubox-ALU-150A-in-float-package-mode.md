@@ -8,7 +8,7 @@ When this symptom happened, the controller was at an idle but driving state: the
 
 This state can be reproduced with VESC tool desktop version, connect the controller at 85V voltage, click the keyboard control on right side bar to use key board control, then tap the right cursor key and release it, the green led of the controller will bright, the controller will idle-driving the MOSFETs, in real time data page, we can see the temperature of FETs will start to rising.
 
-This symptom is only on our controller who adopted the JMSH1001 MOSFETs, mainly the Ubox ALU 85V 150A, Ubox ALU 85V 250A. 
+This symptom is only on our controller who adopted the JMSH1001 MOSFETs, mainly the Ubox ALU 85V 150A, Ubox ALU 85V 250A.
 
 Increase the deadtime of PWM can not ease this heating.
 
