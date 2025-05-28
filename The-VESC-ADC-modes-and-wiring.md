@@ -49,6 +49,9 @@ We need an extra 10K ohm resistor.
 
 On two pins of the switch, one connect to GND, one connect to ADC2 pin of the Comm port. THEN,  on the two pins of the 10K ohm resistor, one connect to the ADC2 pin of the Comm port, one connect to the 3.3V(or VCC/VDD) pin of the Comm port.
 
+Config in VESC tool: choose 'Current No Reverse Brake ADC2' control type, or other type with 'ADC2' in its name.
+
+And don't forget to invert the ADC2 input.
 ![invert the ADC2 input](https://github.com/JohnSpintend/Spintend-manuals/blob/main/pictures/Invert%20the%20ADC2%20input.jpg)
 
-Config in VESC tool: choose 'Current No Reverse Brake ADC2' control type, or other type with 'ADC2' in its name.
+
