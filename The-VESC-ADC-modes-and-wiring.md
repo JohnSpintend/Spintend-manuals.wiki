@@ -9,7 +9,7 @@ Then, goto APP settings->ADC->General tab->Control Type, to select control type.
 ![secect the adc control type](https://github.com/JohnSpintend/Spintend-manuals/blob/main/pictures/select%20the%20ADC%20control%20type.jpg)
 
 
-## Below is most used types: 
+## Below are the most used types: 
 
 | Control type | Simple explain | Wiring if APP to use ADC only | Wiring if APP to use ADC and UART | 
 | -------------| ------------- | ------------- | ------------- | 
