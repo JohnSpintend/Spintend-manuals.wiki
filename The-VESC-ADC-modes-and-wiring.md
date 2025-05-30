@@ -48,6 +48,8 @@ So we have to simulate a ADC signal to VESC, according to the handle-switch stat
 ## Wiring:  
 We need an extra 10K ohm resistor.
 
+![](https://github.com/JohnSpintend/Spintend-manuals/blob/main/pictures/simulate%20ADC2%20brake%20for%20brake%20handle.png)
+
 On two pins of the switch, one connect to GND, one connect to ADC2 pin of the Comm port. THEN,  on the two pins of the 10K ohm resistor, one connect to the ADC2 pin of the Comm port, one connect to the 3.3V(or VCC/VDD) pin of the Comm port.
 
 Config in VESC tool: choose 'Current No Reverse Brake ADC2' control type, or other type with 'ADC2' in its name.
