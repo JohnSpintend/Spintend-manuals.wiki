@@ -92,6 +92,7 @@ The second step is still through Custom File mode to update a 75 300 R2 binary f
 Then you can use the VESC tool the version you like it to update its firmware by VESC tool’s recognition.
 
 **Note: Double Check the firmware name with your Ubox’s hardware, incorrect firmware will cause damage.**
+
 # Recent market feedback issue for Ubox V2: 
 
 **ABS over current error in Ubox v2 with 5.3 firmware**
