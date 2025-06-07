@@ -27,7 +27,7 @@ So from Ubox single 75V they can 100% compatible with VESC original firmware.
 
 We are keeping providing our costumed firmware is for V1’s VDD difference and for our after-sell service. It was gone well until now.
 
-**Recently, we have received some reports back to us that their Uboxes were damaged not long after receiving them. After investigating them, we have found that most of the damages are linked to the uncorrected firmware updating. **
+**Recently, we have received some reports back to us that their Uboxes were damaged not long after receiving them. After investigating them, we have found that most of the damages are linked to the uncorrected firmware updating.**
 
 This article is the guide to deal with the firmware of the Uboxes.
 
