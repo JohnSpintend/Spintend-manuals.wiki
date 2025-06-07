@@ -22,11 +22,12 @@ The first Ubox V1 based on VESC 75 300 (R1) IO, the latter Uboxes based on VESC 
 |Ubox single 75V with type-C USB|3.44V|VESC 75 300 R2|
 |Ubox dual V2 75V with type-C USB|3.44V|VESC 75 300 R2|
 |Ubox dual V2 100V with type-C USB|3.44V|VESC 100 250|
+
 So from Ubox single 75V they can 100% compatible with VESC original firmware.
 
 We are keeping providing our costumed firmware is for V1’s VDD difference and for our after-sell service. It was gone well until now.
 
-Recently, we have received some reports back to us that their Uboxes were damaged not long after receiving them. After investigating them, we have found that most of the damages are linked to the uncorrected firmware updating. 
+**Recently, we have received some reports back to us that their Uboxes were damaged not long after receiving them. After investigating them, we have found that most of the damages are linked to the uncorrected firmware updating. **
 
 This article is the guide to deal with the firmware of the Uboxes.
 
@@ -41,11 +42,11 @@ Currently we provide Ubox custom firmware, the binary file name including the ha
 
 For example:
 
-File "'''VESC_UBOX_V2_75V_100A_FW5.3.bin'''", means the hardware is Ubox V2 75V (dual), current rating is 100A, the corresponding VESC firmware version is 5.3.
+File 'VESC_UBOX_V2_75V_100A_FW5.3.bin', means the hardware is Ubox V2 75V (dual), current rating is 100A, the corresponding VESC firmware version is 5.3.
 
-File "'''VESC_UBOX_75_100_TYPEC_R2_3.3V_100A_FW5.3.bin'''", means the hardware is Ubox V1 75V (dual) with type-C USB, 3.3V VDD, current rating is 100A, the corresponding VESC firmware version is 5.3.
+File 'VESC_UBOX_75_100_TYPEC_R2_3.3V_100A_FW5.3.bin, means the hardware is Ubox V1 75V (dual) with type-C USB, 3.3V VDD, current rating is 100A, the corresponding VESC firmware version is 5.3.
 
-'''Above name rule is same to other version of firmware.''' 
+**Above name rule is same to other version of firmware.** 
 
 # VESC tool and firmware version
 
