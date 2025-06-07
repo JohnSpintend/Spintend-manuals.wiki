@@ -14,32 +14,14 @@ The Uboxes have two fields in changing: The VDD and the MCU IO.
 The Ubox V1 (Red panel) used a 3.3V LDO to power the MCU and periphery. The Ubox V2 (purple panle) made a 3.44V. 
 
 The first Ubox V1 based on VESC 75 300 (R1) IO, the latter Uboxes based on VESC 75 300 R2 IO until now.
-{| class="wikitable"
-|+The evolution of Ubox
-|'''Ubox Hardware'''
-|'''VDD'''
-|'''MCU IO'''
-|-
-|Ubox dual V1 with micro USB
-|3.3V
-|VESC 75 300 (R1) 
-|-
-|Ubox dual V1 with type-C USB
-|3.3V
-|VESC 75 300 R2
-|-
-|Ubox single 75V with type-C USB
-|3.44V
-|VESC 75 300 R2
-|-
-|Ubox dual V2 75V with type-C USB
-|3.44V
-|VESC 75 300 R2
-|-
-|Ubox dual V2 100V with type-C USB
-|3.44V
-|VESC 100 250
-|}
+
+|Ubox Hardware | VDD | MCU IO |
+|----|----|----|
+|Ubox dual V1 with micro USB|3.3V|VESC 75 300 (R1) |
+|Ubox dual V1 with type-C USB|3.3V|VESC 75 300 R2|
+|Ubox single 75V with type-C USB|3.44V|VESC 75 300 R2|
+|Ubox dual V2 75V with type-C USB|3.44V|VESC 75 300 R2|
+|Ubox dual V2 100V with type-C USB|3.44V|VESC 100 250|
 So from Ubox single 75V they can 100% compatible with VESC original firmware.
 
 We are keeping providing our costumed firmware is for V1’s VDD difference and for our after-sell service. It was gone well until now.
