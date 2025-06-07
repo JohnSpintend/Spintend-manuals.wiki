@@ -4,7 +4,7 @@ This article is the guide to deal with the firmware of the Uboxes.
 
 The Ubox family firmware support was committed into the VESC code base recently, in the eve of the release of firmware 6.0. We will see Ubox family in the firmware list of the VESC tool soon.
 
-#The evolution of Ubox
+# The evolution of Ubox
 When we started the Spintend, the first product we designed was targeting the V6 grade dual ESC without DRV8302. Benefited by the low material cost, and the new 75 300 project at that time, we adopted the excellent MOSFETs and drivers with 75 300 HW design principles. The design result was a surprise. 
 
 We are not fast learner, the market and the money in our pocket did not allow us to have much time to maturing a single version. 
@@ -93,7 +93,7 @@ Step2：Click firmware, then custom file, '''choose corresponding correct binary
 
 Reminds: check bin file name in above chapter 2 before you uploading. 
 
-== How to change the firmware to VESC original 75 300 or 100 250? ==
+## How to change the firmware to VESC original 75 300 or 100 250?
 In prudence, we claim the nominal current of Uboxes are within 100A, how ever, some users are giving Uboxes more exaptation, they want to run at higher current, and want to try the original 75 300 R2 or 100 250 firmware.
 
 Let’s use 75 300 R2 as example:
