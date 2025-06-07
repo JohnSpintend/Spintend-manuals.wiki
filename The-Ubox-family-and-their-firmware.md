@@ -68,7 +68,7 @@ Example for VESC tool PC edition:
 
 Step1: Connected Ubox in PC VESC tool
 
-![](img=https://github.com/JohnSpintend/Spintend-manuals/blob/main/pictures/Make_connection.jpg)
+![](https://github.com/JohnSpintend/Spintend-manuals/blob/main/pictures/Make_connection.jpg)
 
 Step2：Click firmware, then custom file, **choose corresponding correct binary file**. Then upload it
 
