@@ -11,8 +11,6 @@ Also we changed all the output to hi-side PMOS switch, this is more convenient t
 
 Buy link: https://spintend.com/collections/diy-electric-scooter-parts/products/ewheel-adc-adapter-v3-for-diy-ebike-escooter-with-vesc
 
-Size: 63 x 53 x 12.5 mm
-
 # Features
 - Horn, head light, turn light, brake & rear light, and reverse light support.
 - All FETs are hi-side PMOS, support co-ground lights.
@@ -26,6 +24,8 @@ Size: 63 x 53 x 12.5 mm
 
 # Wiring
 ![Adapter V3 wiring](https://github.com/JohnSpintend/Spintend-manuals/blob/main/pictures/EwheelADCAdapterV3wiringdiagram.jpg)
+
+Size: 63 x 53 x 12.5 mm
 
 - Mechanical brake, light, horn, reverse and cruise are actually switches, we don't need to distinguish the two wires of each switch.
 
