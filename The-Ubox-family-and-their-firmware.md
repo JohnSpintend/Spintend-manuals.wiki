@@ -100,7 +100,7 @@ Check your motor current setting, make it in spec, over spec usage will cause th
 
 The Ubox v2(both 75v and 100v ) shipped after 2022/4/28 cut in relative solution may ease this problem , but we still shipped with 5.2 firmware, if user want to test in 5.3, welcome your feedback.
 
-**Some burn case in Ubox v2.** 
+**Some burn case in Ubox v2** 
 
 We investigate with customers and verified at least 3 people update wrong firmware or wrong way to update firmware to cause burn case, we highly attention on such kind of failure, still sincerely suggest user to use fuse between ESC and battery for protection no matter what VESC do you use. 
 
