@@ -24,7 +24,6 @@ Buy link: https://spintend.com/collections/diy-electric-scooter-parts/products/e
 
 # Wiring
 ![Adapter V3 wiring](https://github.com/JohnSpintend/Spintend-manuals/blob/main/pictures/EwheelADCAdapterV3wiringdiagram.jpg)
-
 Size: 63 x 53 x 12.5 mm
 
 - Mechanical brake, light, horn, reverse and cruise are actually switches, we don't need to distinguish the two wires of each switch.
