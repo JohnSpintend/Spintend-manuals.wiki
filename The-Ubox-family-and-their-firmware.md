@@ -72,7 +72,7 @@ Step1: Connected Ubox in PC VESC tool
 
 Step2：Click firmware, then custom file, **choose corresponding correct binary file**. Then upload it
 
-![](img=https://github.com/JohnSpintend/Spintend-manuals/blob/main/pictures/Custom file mode.jpg)
+![](img=https://github.com/JohnSpintend/Spintend-manuals/blob/main/pictures/600px-Custom_file_mode.jpg.jpg)
 
 Reminds: check bin file name in above chapter 2 before you uploading. 
 
