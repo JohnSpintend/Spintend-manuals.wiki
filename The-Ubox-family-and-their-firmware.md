@@ -107,4 +107,4 @@ We investigate with customers and verified at least 3 people update wrong firmwa
 In near future, we will cut in our own fuse in Ubox before shipping. And the fuse is also for retail, please add it in your VESC. Fuse will comes soon, wait for it. 
 
 # See also
-[[Main Page]]
+[Home](https://github.com/JohnSpintend/Spintend-manuals/wiki)
