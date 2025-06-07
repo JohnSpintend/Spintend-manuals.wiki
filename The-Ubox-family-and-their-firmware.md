@@ -68,11 +68,11 @@ Example for VESC tool PC edition:
 
 Step1: Connected Ubox in PC VESC tool
 
-![](https://github.com/JohnSpintend/Spintend-manuals/blob/main/pictures/Make_connection.jpg)
+![](img=https://github.com/JohnSpintend/Spintend-manuals/blob/main/pictures/Make_connection.jpg)
 
 Step2：Click firmware, then custom file, '''choose corresponding correct binary file'''. Then upload it
 
-[[File:Custom file mode.jpg|frameless|400x400px]]
+![](img=https://github.com/JohnSpintend/Spintend-manuals/blob/main/pictures/Custom file mode.jpg)
 
 Reminds: check bin file name in above chapter 2 before you uploading. 
 
@@ -83,7 +83,7 @@ Let’s use 75 300 R2 as example:
 
 First, we need a 75 300 R2 binary file update into Ubox, to let VESC tool to recognize it as 75 300 R2 hardware. This binary file can be found in this place: https://github.com/vedderb/vesc_tool/blob/master/res/firmwares/75_300_R2/VESC_default.bin
 
-[[File:Download the binary file from github vesc tool res.jpg|frameless|400x400px]]
+![](img=https://github.com/JohnSpintend/Spintend-manuals/blob/main/pictures/res.jpg)
 
 **This file is just for change the firmware’s identify, do not use it directly. Because this link is in frequent updating by developers.**
 
