@@ -58,9 +58,9 @@ Firmware 5.3 is with 3.01 VESC tool.
 
 The version of VESC tool mobile edition is as same as PC edition. 
 
-'''Cross use the tool and the firmware version is not suggested.''' 
+**Cross use the tool and the firmware version is not suggested.** 
 
-## How to update firmware to Ubox correctly?
+# How to update firmware to Ubox correctly?
 
 Suggest using VESC tool in PC, '''if you are using VESC tool mobile, please make sure do not update the default Firmware the tool prompted.'''
 
@@ -76,7 +76,7 @@ Step2：Click firmware, then custom file, '''choose corresponding correct binary
 
 Reminds: check bin file name in above chapter 2 before you uploading. 
 
-## How to change the firmware to VESC original 75 300 or 100 250?
+# How to change the firmware to VESC original 75 300 or 100 250?
 In prudence, we claim the nominal current of Uboxes are within 100A, how ever, some users are giving Uboxes more exaptation, they want to run at higher current, and want to try the original 75 300 R2 or 100 250 firmware.
 
 Let’s use 75 300 R2 as example:
@@ -85,25 +85,26 @@ First, we need a 75 300 R2 binary file update into Ubox, to let VESC tool to rec
 
 [[File:Download the binary file from github vesc tool res.jpg|frameless|400x400px]]
 
-'''This file is just for change the firmware’s identify, do not use it directly. Because this link is in frequent updating by developers'''.
+**This file is just for change the firmware’s identify, do not use it directly. Because this link is in frequent updating by developers.**
 
 The second step is still through Custom File mode to update a 75 300 R2 binary file into '''Ubox V2 75V'''. 
 
 Then you can use the VESC tool the version you like it to update its firmware by VESC tool’s recognition.
 
-'''Note: Double Check the firmware name with your Ubox’s hardware, incorrect firmware will cause damage.'''
-== Recent market feedback issue for Ubox V2: ==
-'''ABS over current error in Ubox v2 with 5.3 firmware'''
+**Note: Double Check the firmware name with your Ubox’s hardware, incorrect firmware will cause damage.**
+# Recent market feedback issue for Ubox V2: 
+
+**ABS over current error in Ubox v2 with 5.3 firmware**
 
 Check your motor current setting, make it in spec, over spec usage will cause this error.
 
 The Ubox v2(both 75v and 100v ) shipped after 2022/4/28 cut in relative solution may ease this problem , but we still shipped with 5.2 firmware, if user want to test in 5.3, welcome your feedback.
 
-'''Some burn case in Ubox v2.''' 
+**Some burn case in Ubox v2.** 
 
 We investigate with customers and verified at least 3 people update wrong firmware or wrong way to update firmware to cause burn case, we highly attention on such kind of failure, still sincerely suggest user to use fuse between ESC and battery for protection no matter what VESC do you use. 
 
 In near future, we will cut in our own fuse in Ubox before shipping. And the fuse is also for retail, please add it in your VESC. Fuse will comes soon, wait for it. 
 
-== See also ==
+# See also
 [[Main Page]]
