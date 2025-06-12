@@ -127,6 +127,7 @@ Our Adapter V2 is designed for 5V hall system, has built in 5V-3.3V voltage tran
 The default output voltage of Spin-Y2 is 0.7-4.2V, we need to set the start voltage to 0V.
 
 Make connection as below:
+
 **The connection for the Spin-Y2 to Adapter V2**
 
 |Color|Spin-Y2 wire|Adapter V2|
@@ -138,13 +139,19 @@ Make connection as below:
 
 <!--[[File:Wiring1 on ADC adapter.jpg|frameless|533x533px]]-->
 
+Wiring1 on ADC adapter:
+
 <img src=https://github.com/JohnSpintend/Spintend-manuals/blob/main/pictures/Wiring1_on_ADC_adapter.jpg width=600>
 
 <!--[[File:Wiring2 on adc adapter.jpg|frameless|533x533px]]-->
 
+Wiring2 on adc adapter:
+
 <img src=https://github.com/JohnSpintend/Spintend-manuals/blob/main/pictures/Wiring2_on_adc_adapter.jpg width=600>
 
 <!--[[File:Wiring with ADC adapter.jpg|frameless|889x889px]]-->
+
+Wiring with ADC adapter:
 
 <img src=https://github.com/JohnSpintend/Spintend-manuals/blob/main/pictures/Wiring_with_ADC_adapter.jpg width=600>
 
