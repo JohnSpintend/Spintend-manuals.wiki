@@ -102,7 +102,7 @@ Center to forward----0-4.2V.
 
 <!--![[File:Wiring on normal ESC2.jpg|frameless|770x770px]]-->
 
-<img src=https://github.com/JohnSpintend/Spintend-manuals/blob/main/pictures/Wiring_on_normal_ESC2.jpg width=300>
+<img src=https://github.com/JohnSpintend/Spintend-manuals/blob/main/pictures/Wiring_on_normal_ESC2.jpg width=600>
 
 ## Wiring on VESC directly
 **The connection for Spin-Y2 to Ubox(VESC)**
@@ -114,7 +114,7 @@ Center to forward----0-4.2V.
 
 <!--[[File:Wiring on VESC.jpg|frameless|665x665px]]-->
 
-<img src=https://github.com/JohnSpintend/Spintend-manuals/blob/main/pictures/Wiring_on_VESC.jpg width=300>
+<img src=https://github.com/JohnSpintend/Spintend-manuals/blob/main/pictures/Wiring_on_VESC.jpg width=600>
 
 Remark:  
 1. due to Spiny-Y2 is two way throttle, it has bidirectional signal , so no need to do any wiring on Ubox (or other VESC) 's ADC2 port.
