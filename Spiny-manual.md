@@ -100,8 +100,9 @@ Center to forward----0-4.2V.
 
 ## Wiring on Non-VESC
 
+<!--![[File:Wiring on normal ESC2.jpg|frameless|770x770px]]-->
 
-![[File:Wiring on normal ESC2.jpg|frameless|770x770px]]
+<img src=https://github.com/JohnSpintend/Spintend-manuals/blob/main/pictures/Wiring_on_normal_ESC2.jpg width=300>
 
 ## Wiring on VESC directly
 **The connection for Spin-Y2 to Ubox(VESC)**
