@@ -136,11 +136,17 @@ Make connection as below:
 |Green|Normal Throttle|THR|
 |Blue|E-Brake variable|ABRK|
 
-[[File:Wiring1 on ADC adapter.jpg|frameless|533x533px]]
+<!--[[File:Wiring1 on ADC adapter.jpg|frameless|533x533px]]-->
 
-[[File:Wiring2 on adc adapter.jpg|frameless|533x533px]]
+<img src=https://github.com/JohnSpintend/Spintend-manuals/blob/main/pictures/Wiring1_on_ADC_adapter.jpg width=600>
 
-[[File:Wiring with ADC adapter.jpg|frameless|889x889px]]
+<!--[[File:Wiring2 on adc adapter.jpg|frameless|533x533px]]-->
+
+<img src=https://github.com/JohnSpintend/Spintend-manuals/blob/main/pictures/Wiring2_on_adc_adapter.jpg width=600>
+
+<!--[[File:Wiring with ADC adapter.jpg|frameless|889x889px]]-->
+
+<img src=https://github.com/JohnSpintend/Spintend-manuals/blob/main/pictures/Wiring_with_ADC_adapter.jpg width=600>
 
 Then:
 * Set the start point to 0, as described above.
