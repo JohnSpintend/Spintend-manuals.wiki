@@ -1,4 +1,4 @@
-This is the manual for Spin-Y2（V2）, V1 is here: [[Spin-Y manual V1]]
+This is the manual for Spin-Y2（V2）, V1 is here: [Spin-Y manual V1]
 
 Spin-Y2 is a throttle for VESC and common e-scooter/bike.
 
