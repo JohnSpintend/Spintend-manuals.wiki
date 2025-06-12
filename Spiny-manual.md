@@ -145,11 +145,11 @@ Then:
 * Watch tutorial video: https://youtu.be/CZWyGyGVvDQ?si=R0YWiSEG83P0FPLH for wiring details and programming in VESC tool . 
 
 ## FAQ
-###　How does on/off brake and cruise function work?
+### How does on/off brake and cruise function work?
 When the wheel being pushed forward, if the rear button is pressed, Spin-Y2 will hold the throttle output voltage at this time, keeping it till the button be re-pressed or the wheel be pushed backward. Or the mechanical braking is detected. 
 
 When the pull the wheel backward (to right), it's wire(yellow) will connect to the GND by a MOSFET.  When wheel released or pushed forward, the connection to the GND will be release.
-###　Can I connect Spin-Y2 to VESC and supply it with 5V?
+### Can I connect Spin-Y2 to VESC and supply it with 5V?
 Yes you can,  but connect the "VESC throttle" (white wire) to the VESC's ADC input, this wire is a bi-directional signal, 0-3.3V, center is 1.65V, the "Common throttle" is 0.7V to 4.2V in default, which is not safe for VESC, VESC's safe input is 0-3.3V.
 
 The Spin-Y2 can be supplied with 3.3-5.0V, and the output signal voltage range is unaffected by the supply voltage.
