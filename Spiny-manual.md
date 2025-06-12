@@ -102,6 +102,8 @@ Center to forward----0-4.2V.
 
 <!--![[File:Wiring on normal ESC2.jpg|frameless|770x770px]]-->
 
+Wiring on normal ESC
+
 <img src=https://github.com/JohnSpintend/Spintend-manuals/blob/main/pictures/Wiring_on_normal_ESC2.jpg width=600>
 
 ## Wiring on VESC directly
@@ -113,6 +115,8 @@ Center to forward----0-4.2V.
 |White|VESC throttle|ADC1|
 
 <!--[[File:Wiring on VESC.jpg|frameless|665x665px]]-->
+
+Wiring on VESC:
 
 <img src=https://github.com/JohnSpintend/Spintend-manuals/blob/main/pictures/Wiring_on_VESC.jpg width=600>
 
