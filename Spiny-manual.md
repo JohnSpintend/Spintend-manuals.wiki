@@ -121,7 +121,7 @@ Wiring on VESC:
 <img src=https://github.com/JohnSpintend/Spintend-manuals/blob/main/pictures/Wiring_on_VESC.jpg width=600>
 
 Remark:  
-1. due to Spiny-Y2 is two way throttle, it has bidirectional signal , so no need to do any wiring on Ubox (or other VESC) 's ADC2 port.
+1. Due to Spiny-Y2 is two way throttle, it has bidirectional signal , so no need to do any wiring on Ubox (or other VESC) 's ADC2 port.
 
 2. Watch detail tutorial video: https://youtu.be/K-MbL6ovp3o?si=Wj7cDLFTNOv--y8S for your wiring and setup input. 
 
