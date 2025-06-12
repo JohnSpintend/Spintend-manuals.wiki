@@ -111,7 +111,7 @@ Center to forward----0-4.2V.
 |Red| +3.3v/5v|3.3v(VCC) or 5V|
 |White|VESC throttle|ADC1|
 
-[[File:Wiring on VESC.jpg|frameless|665x665px]]
+<!--[[File:Wiring on VESC.jpg|frameless|665x665px]]-->
 
 <img src=https://github.com/JohnSpintend/Spintend-manuals/blob/main/pictures/Wiring_on_VESC.jpg width=300>
 
