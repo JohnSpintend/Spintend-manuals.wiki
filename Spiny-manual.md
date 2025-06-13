@@ -120,7 +120,8 @@ Wiring on VESC:
 
 <img src=https://github.com/JohnSpintend/Spintend-manuals/blob/main/pictures/Wiring_on_VESC.jpg width=600>
 
-Remark:  
+# Remark:  
+
 1. Due to Spiny-Y2 is two way throttle, it has bidirectional signal , so no need to do any wiring on Ubox (or other VESC) 's ADC2 port.
 
 2. Watch detail tutorial video: https://youtu.be/K-MbL6ovp3o?si=Wj7cDLFTNOv--y8S for your wiring and setup input. 
@@ -177,7 +178,7 @@ The Spin-Y2 can be supplied with 3.3-5.0V, and the output signal voltage range i
 Warning :
 
 * Throttle can not disengage Cruise when driver presses Brake Lever - scooter will slowdown with motors disengaged as long as you hold the lever, but once Brake lever released Scooter will get back to Cruise speed. (it is useful feature in city driving in lower power mod, but Be careful in high power modes).
-* "End point Configuration” process will start your motors spinning, have your scooter on a riser (wheels in the air).
+* "End point Configuration” process will start your motors spinning, have your scooter on a bench (make wheels in the air).
 
 ## Notes
 ## See also
