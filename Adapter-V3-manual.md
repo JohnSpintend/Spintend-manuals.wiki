@@ -87,9 +87,9 @@ So the ADC2 input is no needed for VESC, set the APP mode to "Current", set to "
 ## The lights and horn output ports
 ![](https://github.com/JohnSpintend/Spintend-manuals/blob/main/pictures/The_lights_and_horn_output_ports.jpg)
 
-## Throttle current monitor
+## The throttle current monitor
 
-The throttle handle has 3 wires, +, -, and signal, If the "-" wire broken, the throttle handle's out put signal will be pulled up to it's larest value. Driving the controller to maximum speed, and cant not stop. This is dangerous.
+The throttle handle has 3 wires, +, -, and signal, If the "-" wire broken, the throttle handle's out put signal will be pulled up to it's largest value. Driving the controller to maximum speed, and cant not stop. This is dangerous.
 
 Adapter V3 can monitoring the consuming current of the throttle handle, if the current is too low, less than about 0.275mA, Adapter will ignore the throttle input, and gives controller a zero voltage.
 
