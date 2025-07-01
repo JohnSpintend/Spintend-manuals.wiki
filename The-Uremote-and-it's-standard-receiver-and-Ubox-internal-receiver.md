@@ -1,4 +1,3 @@
-# The Uremote and it's standard receiver and Ubox internal receiver
 
 The Uni1 remote (Uremote), can be coupled with an external receiver or with Ubox dual's internal receiver. Some of our users have bought both Ubox dual and an external receiver, when try to put this external receiver and Ubox to be co-working, their behaver will be confusing, this article is help to clear the confusing.
 
@@ -9,7 +8,7 @@ This article is based on momentary button, the default shipping button. And Ubox
 If the Ubox can't be self hold power on when release the button after click button to power on, below steps need to hold the button to keep power on to do finish them (release button to power off Ubox).
 
 1. Unplug the external receiver if you are using it.
-2. '''Power off Uremote.'''
+2. **Power off Uremote.**
 3. Power on Ubox only, check if the button LED blinks in 3 seconds after power on, if yes, power off Ubox and skip step 4; If not, do setp4.
 4. When Ubox's button LED solid green, click button 8 times, then wait 1second, button LED will off 1 second then on again, then power off Ubox, check button as step 3.
 5. Power on Uremote, go into setting menu->Receiver Config->Binding->Enter, then power on Ubox, the binding will successful, if not ,try again, if still not, please contact us.
@@ -27,7 +26,7 @@ Leave the external receiver alone if you coupled the Uremote with Ubox. Unless U
 
 ## Concludes and explains
 
-1. '''Ubox single 75V''' don't integrated a receiver, so the external receiver is the only option, avoided this issue.
+1. **Ubox single 75V** doesn't integrated a receiver, so the external receiver is the only option, avoided this issue.
 2. Both the external receiver and Ubox's internal receiver are searching binding signal in 0.4 second time window after power on, so don't let them be power on simultaneously unless the Ubox V2 is being disabled its own receiver function.
 3. For Ubox V1 dual, the click 8/9 times to enable/disable the internal receiver function is not available, so avoid to let Ubox V1 and external receiver be power on simultaneously ever.
 
@@ -36,6 +35,6 @@ Leave the external receiver alone if you coupled the Uremote with Ubox. Unless U
 ## See also
 [Main Page](../)
 
-[[The power button of Ubox]]
+[The power button of Ubox]()
 
-[[The setting menu of Uremote#Receiver Config|The setting menu of Uremote]]
+[The setting menu of Uremote]()
