@@ -3,9 +3,8 @@ The fan socket is implemented from VESC AUX port:
 
 To enable it on the VESC tool PC edition:
 
-[[File:Set VESC AUX port.png]]
 <img src="https://github.com/JohnSpintend/Spintend-manuals/blob/main/pictures/Set_VESC_AUX_port.png" width = "300"/>
 
 The MOSFET of AUX control is a '''low-side switch''', so connect your fan's '''positive wire to '12V' pin''', and the '''negative wire to the 'FAN-'''', check them when the fan not work properly. And the fan should be 12V spec.
 
-[[File:Fan pluged in ubox v2.jpg]]
+<img src = "https://github.com/JohnSpintend/Spintend-manuals/blob/main/pictures/Fan_pluged_in_ubox_v2.jpg" width = "300"/>
