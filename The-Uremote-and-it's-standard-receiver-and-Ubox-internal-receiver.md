@@ -34,7 +34,7 @@ Leave the external receiver alone if you coupled the Uremote with Ubox. Unless U
 ## FAQ
 
 ## See also
-[[Main Page]]
+[Main Page](../)
 
 [[The power button of Ubox]]
 
