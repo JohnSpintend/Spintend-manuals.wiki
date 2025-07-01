@@ -2,7 +2,7 @@ The fan socket is implemented from VESC AUX port:
 
 //[[File:The aux port of vesc 75 300.jpg|300x300px]]
 
-</img src= The aux port of vesc 75 300.jpg, witdth = 300>
+</img src= https://github.com/JohnSpintend/Spintend-manuals/blob/main/pictures/The_aux_port_of_vesc_75_300.jpg, witdth = 300>
 
 To enable it on the VESC tool PC edition:
 
