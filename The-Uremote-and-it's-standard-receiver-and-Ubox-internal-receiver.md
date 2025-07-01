@@ -1,4 +1,3 @@
-# The Uremote and it's standard receiver and Ubox internal receiver
 
 The Uni1 remote (Uremote), can be coupled with an external receiver or with Ubox dual's internal receiver. Some of our users have bought both Ubox dual and an external receiver, when try to put this external receiver and Ubox to be co-working, their behaver will be confusing, this article is help to clear the confusing.
 
