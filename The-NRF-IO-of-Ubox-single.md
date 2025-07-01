@@ -1,4 +1,3 @@
-# The NRF IO of Ubox single
 
 Limit by it's size and design structure, the Ubox single doesn't provide a NRF port. 
 
