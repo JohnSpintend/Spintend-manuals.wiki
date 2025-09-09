@@ -77,7 +77,7 @@ Display needs the correct motor information to calculate the correct speed and t
 
 <img src= ??>
 
-## Connect the USB charge port input wire
+## Connect the input wire of USB charge port 
 
 The buck convertor of USB port accepts 12-72V input.  
 
