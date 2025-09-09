@@ -22,7 +22,7 @@ This Display is designed to simplify it.
 | Item | Value     |
 | :---------------------------- | :-------- |
 | Supply voltage for LCD        | 4.5-5.3V |
-| Current consumption of LCD    | Less than 200mA |
+| Current consumption of LCD    | Less than 200mA?? |
 | Supply voltage for USB charge port | 12-72V   |
 | USB charge port voltage | 5V |
 | USB charge port maximum current | 2A |
@@ -68,6 +68,8 @@ Then Display power on sequence:
 4. If an available VESC UART data packet received, LCD will switch to normal display state.
 
 **The normal display content:**
+
+Todo
 
 <img src= ??>
 
