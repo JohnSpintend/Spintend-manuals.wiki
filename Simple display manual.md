@@ -79,6 +79,8 @@ Display needs the correct motor information to calculate the correct speed and t
 
 <img src= https://github.com/JohnSpintend/Spintend-manuals/blob/main/pictures/Configure_motor_poles_and_diameter_in_vesc_tool.jpg>
 
+The poles, gear ratio, and wheel diameter are need to set correctly.
+
 ## Connect the input wire of USB charge port 
 
 The buck convertor of USB port accepts 12-72V input.  
