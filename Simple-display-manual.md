@@ -147,7 +147,7 @@ Steps:
 
 ## Firmware
 
-[Firmware](https://github.com/JohnSpintend/Simple-Display-FW)
+https://github.com/JohnSpintend/Simple-Display-FW
 
 ## See also
 
