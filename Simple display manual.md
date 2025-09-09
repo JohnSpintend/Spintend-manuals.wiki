@@ -17,17 +17,17 @@ This Display is designed to simplify it.
 
 ## Specifications
 
-| Item | Value     | Condition |
-| :---------------------------- | :-------- | :----|
-| Supply voltage for LCD        | 4.5-5.3V | |
-| Current consumption of LCD    | Less than 150mA |5V supply|
-| Supply voltage for USB charge port | 12-72V   ||
-| USB charge port voltage | 5V ||
-| USB charge port maximum current | 2A ||
-| USB charge port type | type A ||
-| USB charge port standby current | Less than 4mA, with 12V input ||
-| Screen size | ?inch, xx xx mm ||
-| Cable length | ? mm/inch ||
+| Item | Value     |
+| :---------------------------- | :-------- |
+| Supply voltage for LCD        | 4.5-5.3V |
+| Current consumption of LCD    | Less than 150mA |
+| Supply voltage for USB charge port | 12-72V   |
+| USB charge port voltage | 5V |
+| USB charge port maximum current | 2A |
+| USB charge port type | type A |
+| USB charge port standby current | Less than 4mA, with 12V input |
+| Screen size | 3.6inch diagonal,  60 x 100mm outer dimensions |
+| Cable length | 1800mm/70.8inch |
 
 
 
