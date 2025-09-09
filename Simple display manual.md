@@ -85,7 +85,7 @@ The poles, gear ratio, and wheel diameter are need to set correctly.
 
 The buck convertor of USB port accepts 12-72V input.  
 
-Be noted that the GND/- is shared with UART port, the black wire.
+The GND/- is shared with UART port, the black wire.
 
 When UART is working, connect the blue wire to the battery+, 5V voltage will appear on USB charge port. 
 
