@@ -77,7 +77,7 @@ Todo
 
 Display needs the correct motor information to calculate the correct speed and trip data, by read the VESC's motor configuration. So we need to config the right motor parameters into the controller by VESC tool.
 
-<img src= ??>
+<img src= https://github.com/JohnSpintend/Spintend-manuals/blob/main/pictures/Configure_motor_poles_and_diameter_in_vesc_tool.jpg>
 
 ## Connect the input wire of USB charge port 
 
