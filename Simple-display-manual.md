@@ -19,7 +19,7 @@ This Display is designed to simplify it.
 
 | Item | Value     |
 | :---------------------------- | :-------- |
-| Supply voltage for LCD        | 4.5-5.3V |
+| Supply voltage for LCD        | 4.7-5.3V |
 | Current consumption of LCD    | Less than 150mA |
 | Supply voltage for USB charge port | 12-72V   |
 | USB charge port voltage | 5V |
