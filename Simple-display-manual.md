@@ -26,7 +26,7 @@ This Display is designed to simplify it.
 | USB charge port maximum current | 2A |
 | USB charge port type | type A |
 | USB charge port standby current | Less than 4mA, with 12V input |
-| Screen size | 3.6inch diagonal,  60 x 100mm outer dimensions |
+| Screen size | 3.6 inch diagonal,  60 x 100mm outer dimensions |
 | Cable length | 1800mm/70.8inch |
 
 
