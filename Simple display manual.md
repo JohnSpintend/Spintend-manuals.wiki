@@ -95,7 +95,7 @@ The USB port is charge only, no date communications.
 
 ## The special configurations of Display
 
-To do below configurations, we have to plug off  the Display from VESC controller, and prepare a 5V power. Or just pick out the **TX** and **RX** wire, keeping the 5V and GND connecting to the controller.
+To do below configurations, we have to plug off  the Display from VESC controller, and prepare a 5V power source. Or just pick out the **TX** and **RX** wire, keeping the 5V and GND connecting to the controller.
 
 ### Change the imperial/metric mode
 
