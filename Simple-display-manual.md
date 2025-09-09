@@ -34,7 +34,7 @@ This Display is designed to simplify it.
 **The functions of the wires:**
 
 | Wire color | Function |
-|:----|----|
+|:----|:----|
 | Red | 5V |
 | Black | GND/- |
 | Yellow | TX |
