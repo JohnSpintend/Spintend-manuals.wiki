@@ -145,6 +145,10 @@ Steps:
 
 ## Notes
 
+## Firmware
+
+[Firmware](https://github.com/JohnSpintend/Simple-Display-FW)
+
 ## See also
 
 [Home](https://github.com/JohnSpintend/Spintend-manuals/wiki)
