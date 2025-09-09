@@ -1,5 +1,3 @@
-# Simple display manual
-
 //Editing, not finished yet.
 
 VESC is powerful and flexible, but a little complicated. It's not so easy to install and adapte a screen to display running information. You have to find a adequate screen, and make a convert/bridge module to communicate between screen and VESC. Or another way, to write a lisp script for VESC, to communicate to the screen directly.  
