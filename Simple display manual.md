@@ -67,7 +67,7 @@ Then Display power on sequence:
 
 **The normal display content:**
 
-Todo
+Picture nedded
 
 <img src= ??>
 
