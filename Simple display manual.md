@@ -91,9 +91,9 @@ When UART is working, connect the blue wire to the battery+, 5V voltage will app
 
 Plug in a USB chargeable device, the charge will beginning.
 
-If your controller has a 12V port, you can connect the blue wire to your 12V port instead, thus the USB part of the Display can be controlled by controller.
+If your controller has a 12V port, you can connect the blue wire to your 12V port instead, thus the controller can controls the USB port.  **But make sure this 12V port can provide enough current to the USB port**.
 
-Or, if you are using the ignition key, you can connect the blue wire to your ignition key instead, thus ignition key can control the USB port.
+Or, if you are using the ignition key, you can connect the blue wire to your ignition key instead, thus ignition key can controls the USB port.
 
 The USB port is charge only, no date communications.
 
