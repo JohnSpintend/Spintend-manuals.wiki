@@ -17,17 +17,17 @@ This Display is designed to simplify it.
 
 ## Specifications
 
-| Item | Value     |
-| :---------------------------- | :-------- |
-| Supply voltage for LCD        | 4.5-5.3V |
-| Current consumption of LCD    | Less than 150mA |
-| Supply voltage for USB charge port | 12-72V   |
-| USB charge port voltage | 5V |
-| USB charge port maximum current | 2A |
-| USB charge port type | type A |
-| USB charge port standby current | Less than 4mA, with 12V input |
-| Screen size | ?inch, xx xx mm |
-| Cable length | ? mm/inch |
+| Item | Value     | Condition |
+| :---------------------------- | :-------- | :----|
+| Supply voltage for LCD        | 4.5-5.3V | |
+| Current consumption of LCD    | Less than 150mA |5V supply|
+| Supply voltage for USB charge port | 12-72V   ||
+| USB charge port voltage | 5V ||
+| USB charge port maximum current | 2A ||
+| USB charge port type | type A ||
+| USB charge port standby current | Less than 4mA, with 12V input ||
+| Screen size | ?inch, xx xx mm ||
+| Cable length | ? mm/inch ||
 
 
 
@@ -101,11 +101,13 @@ To do below configurations, we have to plug off  the Display from VESC controlle
 
 ### Change the imperial/metric mode
 
-Power off the Display, Connect the RX wire to the GND wire(green and black wires).
+Steps:
 
-Power on the Display, wait 3seconds, the Display will change the imperial/metric  mode.
+1. Power off the Display, Connect the RX wire to the GND wire(green and black wires).
 
-Power off the Display, restore the normal wiring.
+2. Power on the Display, wait 3seconds, the Display will change the imperial/metric  mode.
+
+3. Power off the Display, restore the normal wiring.
 
 ### Test TX and RX IO
 
