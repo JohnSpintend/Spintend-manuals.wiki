@@ -59,7 +59,7 @@ Check them when finished the wiring, then power on VESC.
 
 Then Display power on sequence:
 
-1. Back light on, LCD display all segment.
+1. Back light on, LCD display all segments.
 
 2. Display ODO.
 
