@@ -1,8 +1,6 @@
 //Editing, not finished yet.
 
-VESC is powerful and flexible, but a little complicated. It's not so easy to find a adequate screen, and make a convert/bridge module to communicate between screen and VESC. Or another way, to write a lisp script for VESC, to communicate to the screen directly.  
-
-Both ways are not so easy for most users.
+VESC is powerful and flexible, but a little complicated. It's not so easy to find a adequate screen, and to make a convert/bridge module to communicate between screen and VESC, Or another way, to write a lisp script for VESC to communicate to the screen directly. They are not so easy for most users. 
 
 This Display is designed to simplify it.
 
@@ -12,7 +10,6 @@ This Display is designed to simplify it.
 * 4 wires UART: 5V, GND, TX and RX.
 * An extra 5V buck convertor for USB charge port, accepts 12V-72V wide input voltage.
 * Auto support VESC firmware version from 5.2 to the newest, and upgradable through UART port.
-
 * Readable in sunlight.
 
 ## Specifications
