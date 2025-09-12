@@ -20,7 +20,7 @@ This Display is designed to simplify it.
 | Current consumption of LCD    | Less than 150mA |
 | Supply voltage for USB charge port | 12-72V   |
 | USB charge port voltage | 5V |
-| USB charge port maximum current | 2A |
+| USB charge port maximum current | 500mA |
 | USB charge port type | Type A |
 | USB charge port standby current | Less than 4mA, with 12V input |
 | Screen size | 3.6 inch diagonal,  60 x 100mm outer dimensions |
