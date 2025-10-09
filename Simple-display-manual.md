@@ -102,7 +102,7 @@ Steps:
 
 1. Power off the Display, Connect the RX wire to the GND wire(green and black wires).
 
-2. Power on the Display, wait 3seconds, the Display will change the imperial/metric  mode.
+2. Power on the Display, wait 3seconds, the Display will change the imperial/metric(mile/km) mode.
 
 3. Power off the Display, restore the normal wiring.
 
