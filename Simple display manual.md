@@ -69,7 +69,7 @@ Then Display power on sequence:
 
 Picture nedded
 
-<img src= ??>
+<img src= https://github.com/JohnSpintend/Spintend-manuals/blob/main/pictures/Simple_display_panel.jpg>
 
 ## Configure the VESC
 
