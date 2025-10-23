@@ -1,4 +1,3 @@
-//Editing, not finished yet.
 
 VESC is powerful and flexible, but a little complicated. It's not so easy to find a adequate screen, and to make a convert/bridge module to communicate between screen and VESC, Or another way, to write a lisp script for VESC to communicate to the screen directly. They are not so easy for most users. 
 
@@ -64,8 +63,6 @@ Then Display power on sequence:
 4. If an available VESC UART data packet received, LCD will switch to normal display state.
 
 **The normal display content:**
-
-Picture nedded
 
 <img src= https://github.com/JohnSpintend/Spintend-manuals/blob/main/pictures/Simple_display_panel.jpg>
 
