@@ -1,8 +1,6 @@
 //Editing, not finished yet.
 
-VESC is powerful and flexible, but a little complicated. It's not so easy to install and adapte a screen to display running information. You have to find a adequate screen, and make a convert/bridge module to communicate between screen and VESC. Or another way, to write a lisp script for VESC, to communicate to the screen directly.  
-
-Both ways are not so easy for most users.
+VESC is powerful and flexible, but a little complicated. It's not so easy to find a adequate screen, and to make a convert/bridge module to communicate between screen and VESC, Or another way, to write a lisp script for VESC to communicate to the screen directly. They are not so easy for most users. 
 
 This Display is designed to simplify it.
 
@@ -12,29 +10,29 @@ This Display is designed to simplify it.
 * 4 wires UART: 5V, GND, TX and RX.
 * An extra 5V buck convertor for USB charge port, accepts 12V-72V wide input voltage.
 * Auto support VESC firmware version from 5.2 to the newest, and upgradable through UART port.
-
 * Readable in sunlight.
 
 ## Specifications
 
 | Item | Value     |
 | :---------------------------- | :-------- |
-| Supply voltage for LCD        | 4.5-5.3V |
+| Supply voltage for LCD        | 4.7-5.3V |
 | Current consumption of LCD    | Less than 150mA |
 | Supply voltage for USB charge port | 12-72V   |
-| USB charge port voltage | 5V |
-| USB charge port maximum current | 2A |
-| USB charge port type | type A |
+| USB charge port voltage | 5.1V|
+| USB charge port maximum current | 500mA |
+| USB charge port type | Type A |
 | USB charge port standby current | Less than 4mA, with 12V input |
-| Screen size | 3.6inch diagonal,  60 x 100mm outer dimensions |
-| Cable length | 1800mm/70.8inch |
+| Screen size | 3.6 inch diagonal,  60 x 100mm outer dimensions |
+| Cable length | 1.8mm/70.8inch |
+| Display type | LCD |
 
 
 
 **The functions of the wires:**
 
 | Wire color | Function |
-|:----|----|
+|:----|:----|
 | Red | 5V |
 | Black | GND/- |
 | Yellow | TX |
@@ -105,7 +103,7 @@ Steps:
 
 1. Power off the Display, Connect the RX wire to the GND wire(green and black wires).
 
-2. Power on the Display, wait 3seconds, the Display will change the imperial/metric  mode.
+2. Power on the Display, wait 3seconds, the Display will change the imperial/metric(mile/km) mode.
 
 3. Power off the Display, restore the normal wiring.
 
@@ -147,7 +145,7 @@ Steps:
 
 ## Firmware
 
-[Firmware](https://github.com/JohnSpintend/Simple-Display-FW)
+https://github.com/JohnSpintend/Simple-Display-FW
 
 ## See also
 
