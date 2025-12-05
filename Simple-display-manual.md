@@ -132,6 +132,12 @@ Steps:
 
 4. After Display restart, power off the Display, restore the normal wiring.
 
+## If the running speed beyond
+Simple display was initially designed for normal e-scooters, their speed will not exceeds 100kph. 
+Two ways to solve this issue:
+1. Change the unit from metric to imperial, described above.
+2. Use the *kph_1xx* firmware instead: https://github.com/JohnSpintend/Simple-Display-FW/tree/main
+
 ## Caution and limits
 
 1. Our solution is based on open source VESC, users should fully understand the risks of open source projects.  
