@@ -132,7 +132,7 @@ Steps:
 
 4. After Display restart, power off the Display, restore the normal wiring.
 
-## If the running speed beyond
+## If the running speed beyond 99.9 KPH
 Simple display was initially designed for normal e-scooters, their speed will not exceeds 100kph. 
 Two ways to solve this issue:
 1. Change the unit from metric to imperial, described above.
