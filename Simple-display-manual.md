@@ -134,6 +134,7 @@ Steps:
 
 ## If the running speed beyond 99.9 KPH
 Simple display was initially designed for normal e-scooters, their speed will not exceeds 100kph. 
+
 Two ways to solve this issue:
 1. Change the unit from metric to imperial, described above.
 2. Use the *kph_1xx* firmware instead: https://github.com/JohnSpintend/Simple-Display-FW/tree/main
