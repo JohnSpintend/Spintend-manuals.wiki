@@ -12,4 +12,4 @@ We have a equation: **Power = Voltage x Current**. The battery voltage is usuall
 
 So usually, at low speed, the phase/motor current will lower than the battery current, because lower speed means lower power. When speed increase, the battery current will increase, at a point, the battery current reaches the phase/motor current, this is rare, and is the hard time for controller and the motor.
 
-In VESC, the battery current is mainly for protect the battery current, usually set the battery limit to you battery/BMS's limit. And set the phase current to your motor's limit, if the controller's phase current can not satisfy your motor, you need a bigger controller.
+In VESC, the battery current is mainly for protect the battery,  set the battery limit to you battery/BMS's limit. And set the phase current to your motor's limit, if the controller's phase current can not satisfy your motor, you need a bigger controller.
