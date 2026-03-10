@@ -10,7 +10,7 @@ We have a equation: **Power = Voltage x Current**. The battery voltage is usuall
 
 So usually, at low speed, the phase/motor current will lower than the battery current, because lower speed means lower power. When speed increase, the battery current will increase, at a point, the battery current reaches the phase/motor current, this is rare, and is a hard time for controller and motor.
 
-Eventually, we can figure out that the motor's voltage must changed in different speed? Yes it is! Lower the motor speed, lower the motor voltage, higher speed, higher motor voltage. Motor's voltage is regenerative voltage,  generated from the spinning of the motor. Now the two equations can be balanced: **Force x Velocity<sub>motor</sub> = Voltage x Current<sub>battery</sub>**.
+Eventually, we can figure out that the motor's voltage must changed in different speed? Yes it is! Lower the motor speed, lower the motor voltage, higher speed, higher motor voltage. Motor's voltage is regenerative voltage,  generated from the spinning of the motor. Now the two equations can be balanced: **(Force x Velocity)<sub>motor</sub> = (Voltage x Current)<sub>battery</sub>**.
 
 In VESC, the battery current is mainly for protect the battery,  set the battery limit to you battery/BMS's limit. And set the phase current to your motor's limit, if the controller's phase current can not satisfy your motor, you need a bigger controller.
 
