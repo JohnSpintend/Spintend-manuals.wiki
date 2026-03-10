@@ -1,8 +1,8 @@
-# The battery current and phase current, a force and speed view
+# 
 
 The phase current is the current that the FETs conducting, and  it is the current running in motor. Usually, same motor current same motor torque. 
 
-Let's begin from fixed current, for example, the maximum phase current (maximum torque/force), in **Newton's law, the Power = Force x Velocity. ** 
+Let's begin from fixed current, for example, the maximum phase current (maximum torque/force), in **Newton's law, the Power = Force x Velocity**. 
 
 So low speed, low power. Higher speed, higher power.
 
