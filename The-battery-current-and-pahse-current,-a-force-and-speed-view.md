@@ -14,7 +14,7 @@ Eventually, we can figure out that the motor's voltage must changed in different
 
 **The power is the same power**, based on this same power, let's combine the equations:
 
- **(Force x Velocity)<sub>motor</sub> =(Current x Voltage)<sub>motor</sub> = (Voltage x Current)<sub>battery</sub>**. 
+ **(Force x Velocity)<sub>motor</sub> = (Current x Voltage)<sub>motor</sub> = (Voltage x Current)<sub>battery</sub>**. 
 
 In our example, motor's current and battery's voltage are constants, we can see form  equation above, motor changes it's voltage if speed change, on the other side, the battery changes it's current. The converting job is done by controller.
 
