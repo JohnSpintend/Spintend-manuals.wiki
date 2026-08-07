@@ -1,6 +1,8 @@
 **Adapter V3.1 manual**
 
-The sale page is well illustrated: https://spintend.com/collections/diy-electric-scooter-parts/products/ewheel-adc-adapter-v3-1-for-diy-ebike-escooter-with-vesc
+The sale page is well illustrated: 
+
+https://spintend.com/collections/diy-electric-scooter-parts/products/ewheel-adc-adapter-v3-1-for-diy-ebike-escooter-with-vesc
 
 The V3.0 and V3.1 are firmware compatible.
 
