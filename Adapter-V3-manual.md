@@ -1,5 +1,7 @@
 **Adapter V3 manual**
 
+**The hardware upgrade version V3.1 is here: ** manual  https://github.com/JohnSpintend/Spintend-manuals/wiki/Adapter-V3.1-manual
+
 
 The Adapter V3 is designed to make wiring and configurating more conveniently and intuitively for build the e-bike/e-scooter and other vehicle types. It's a upgrade version of our Adapter V2.
 
